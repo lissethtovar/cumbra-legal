@@ -1,18 +1,26 @@
-# INS-0031 — v11 de Anestesia, solo borrador
+# Cumbra Anestesia · Borrador v11
 
 Responsable de la propuesta: Codex. Auditoría: Claude. Aceptación: Lisseth por Andamia.
 
-Base: `ce83eeed1202e9d63c726d78bf267e6837a14057` (v10). Rama `codex/ins0031-privacidad-v11`; no fusionar ni publicar. La v10 de main continúa vigente y no se modificó Trauma.
+Base publicada `ce83eeed1202e9d63c726d78bf267e6837a14057` (v10). Rama de borrador `codex/ins0031-privacidad-v11`. Revisión del 29-11-2026.
 
-Se añaden RevenueCat, finalidad de acceso/compra/restauración, identificador vinculado e historial, base de prestación contractual/obligaciones legales, transferencias y límite de borrado/retención. Se retira la afirmación absoluta sobre ausencia de fines propios de todos los proveedores, que ya estaba observada para Expo.
+## Cambios respecto del borrador del 4 de noviembre
 
-No se certifican contratos aceptados, plazos no medidos, región efectiva ni comportamiento de un binario inexistente. El HTML marca los puntos que deben completarse antes de la aceptación: contraparte y configuración de RevenueCat, retención y procedimiento de supresión. No se afirma que una eliminación de cuenta cancele la suscripción.
+- Racha y avisos. Se declara la zona horaria del teléfono aunque el recordatorio esté apagado, la hora elegida, el estado de la preferencia, el identificador de notificaciones y los registros técnicos de entrega.
+- Apagado. Se distingue apagar en Perfil, que elimina el identificador y los registros del servidor cuando se confirma, de revocar el permiso del teléfono, que bloquea la presentación de los avisos y se sincroniza con el servidor cuando la app vuelve a comprobarlo con conexión. La hora queda como preferencia de la cuenta. El código programa purgar los recibos pendientes de más de 48 horas cuando corre su limpieza periódica, sin prometer una hora exacta de borrado ni extender ese plazo a Expo o Apple.
+- Proveedores. Sigue declarada la analítica con PostHog. Se mantiene RevenueCat para el historial de compras y la restauración. Se identifica a Apple para compras y a Expo y APNs para la entrega de los avisos. Los límites de eliminación de cuenta y gestión de suscripciones se mantienen visibles.
+- Derechos. La Ley 21.855 fija la entrada en vigencia general de la Ley 21.719 el 15 de octubre de 2027. El alcance de los derechos y el plazo de respuesta se remiten a la norma aplicable a cada solicitud.
 
-Fuentes primarias consultadas el 2026-11-04:
+## Evidencia y pendientes antes de aceptar
 
-- [RevenueCat, DPA](https://www.revenuecat.com/dpa): tratamiento por instrucciones y transferencias; no acredita aceptación por Andamia.
-- [RevenueCat, privacidad](https://www.revenuecat.com/privacy): categorías de transacción e identificadores y retención; confirmar configuración efectiva.
-- [RevenueCat, Apple App Privacy](https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy): historial de compras; con UUID de cuenta se propone vinculado.
-- [Apple, suscripciones](https://developer.apple.com/app-store/subscriptions/): términos y presentación de suscripción/oferta.
+- La implementación de compra de `cumbra-suite`, rama `codex/ins0030-build14` en `1e292f6`, usa el identificador de la cuenta con RevenueCat. Contrastar configuración, productos, datos transmitidos y restauración en el binario candidato cuando esté disponible. Confirmar el acuerdo aplicable a la cuenta de Andamia, transferencias y subencargados, plazos efectivos de conservación y el procedimiento de supresión de RevenueCat.
+- La declaración de racha y notificaciones se apoya en INS-0039 e INS-0044 (migraciones `20261128183812` y `20261128231026`, y función v5 según Dirección). Verificar en iPhone el permiso, el interruptor y la entrega cuando exista el candidato. Esta actualización se basó en el código, el expediente y la documentación, sin consultas a producción.
+- Confirmar las contrapartes y garantías de los proveedores y la configuración del candidato antes de cerrar las declaraciones de tienda. En particular, revisar la región efectiva de PostHog, el plazo de los respaldos y la retención de analítica.
+- Claude revisa y Lisseth acepta la revisión final antes de coordinar una publicación. La política vigente está en `main`.
 
-Antes de publicar: revisar el diff, completar los pendientes, contrastar el tráfico y configuración del candidato, aceptar Lisseth la versión final, y coordinar por separado la publicación. Ninguno de estos pasos se presume cumplido por este commit.
+## Fuentes primarias
+
+- Ley que aplaza la vigencia general de la Ley 21.719. [Diario Oficial de Chile, Ley 21.855](https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf)
+- Descripción de los recibos y de la entrega a través de APNs. [Expo, servicio de envío](https://docs.expo.dev/push-notifications/sending-notifications/)
+- Tratamiento de los datos por cuenta del cliente y garantías contractuales del proveedor. [RevenueCat, DPA](https://www.revenuecat.com/dpa)
+- Categorías de datos de la tienda y conservación de registros de compras. [Apple, App Store y la privacidad](https://www.apple.com/legal/privacy/data/es-419/app-store/)

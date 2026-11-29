@@ -12,7 +12,7 @@
 
   <p class="marca">Cumbra Anestesia</p>
   <h1>Política de privacidad</h1>
-  <p class="vigencia">Versión 11 · Borrador del 4 de noviembre de 2026 · No publicado ni aceptado</p>
+  <p class="vigencia">Versión 11 · Borrador del 29 de noviembre de 2026 · No publicado ni aceptado</p>
   <p><strong>Borrador sujeto a revisión de Claude y aceptación de Andamia. No sustituye la versión 10 publicada.</strong></p>
 
   <p>Cumbra Anestesia es una aplicación de estudio para profesionales de la salud. Esta política
@@ -57,13 +57,18 @@
         más rápido y seguro respondes, más tarda la pregunta en volver.</td>
       </tr>
       <tr>
-        <td>Racha y estadísticas de estudio</td>
-        <td>Mostrarte tu constancia dentro de la aplicación.</td>
+        <td>Racha, estadísticas de estudio y zona horaria</td>
+        <td>Mostrarte tu constancia. Guardamos la zona horaria configurada en tu teléfono
+        para contar los días de tu racha según tu calendario local, incluso si tienes los
+        recordatorios apagados.</td>
       </tr>
       <tr>
-        <td>Identificador de notificaciones</td>
-        <td>Enviarte recordatorios de estudio, solo si aceptas las notificaciones. Si las
-        rechazas, no se guarda.</td>
+        <td>Preferencias de recordatorio, identificador de notificaciones y registros de entrega</td>
+        <td>Guardamos si activaste el recordatorio y la hora que elegiste. Si lo activas y
+        concedes el permiso en el teléfono, usamos un identificador de notificaciones para
+        enviarte como máximo un aviso al día durante la hora que elegiste, si estudiaste ayer y aún no has
+        estudiado hoy. Asociamos ese identificador a un registro técnico del envío para
+        comprobar su estado y retirar identificadores que ya no funcionan.</td>
       </tr>
       <tr>
         <td>Registros de acceso</td>
@@ -110,12 +115,16 @@
 
   <h2>Por qué podemos tratarlos</h2>
   <p>Tratamos el correo y el progreso porque son imprescindibles para prestarte el servicio que
-  pides al crear la cuenta: guardar tu avance. El identificador de notificaciones se trata
-  únicamente con tu consentimiento, que das al aceptar las notificaciones. Puedes retirarlo en
-  cualquier momento desactivando las notificaciones de Cumbra en los ajustes de tu teléfono:
-  dejarás de recibirlas. Si además quieres que borremos el identificador guardado, escríbenos a
-  <a href="mailto:soporte@andamia.io">soporte@andamia.io</a> o elimina tu cuenta, que lo borra
-  junto con el resto de tu perfil.</p>
+  pides al crear la cuenta y guardar tu avance. Usamos la zona horaria para calcular la racha.
+  Los recordatorios son opcionales. Los activas en la aplicación y autorizas el permiso en el
+  teléfono. Puedes retirar tu consentimiento en <strong>Perfil → Recordatorio diario</strong>.
+  Cuando la aplicación confirma el apagado, el servidor borra el identificador y los registros
+  de entrega que guarda asociados a tu cuenta. La hora elegida queda guardada como una
+  preferencia para cuando quieras volver a activarlo.</p>
+  <p>También puedes quitar el permiso en los ajustes del teléfono. El teléfono deja de mostrar
+  avisos y, cuando la aplicación vuelve a comprobar el permiso con conexión, solicita quitar el
+  identificador del servidor. Para apagar el recordatorio y borrar también los registros de
+  entrega, usa el interruptor en Perfil.</p>
   <p>Tratamos los datos de suscripción para ejecutar el servicio de acceso contratado y
   atender su restauración y soporte. Los registros que deban conservarse para cumplir
   obligaciones legales se tratan con esa finalidad. La prueba introductoria, si eres elegible,
@@ -127,7 +136,9 @@
   <ul>
     <li><strong>Supabase</strong> — alojamiento de la base de datos y del sistema de cuentas.
     Ahí viven tu correo y tu progreso.</li>
-    <li><strong>Expo</strong> — envío de las notificaciones, si las has aceptado.</li>
+    <li><strong>Expo Push Service y Apple Push Notification service (APNs)</strong> — entrega
+    de recordatorios en iPhone, cuando los activas. El servicio de envío recibe el
+    identificador del dispositivo para notificaciones y el texto del aviso.</li>
     <li><strong>PostHog</strong> — analítica de uso de la aplicación, con los datos descritos
     arriba.</li>
     <li><strong>RevenueCat, Inc.</strong> — comprobación y restauración de compras y del acceso
@@ -149,17 +160,13 @@
   las empresas que nos prestan estos servicios —Supabase, Expo, PostHog y RevenueCat— están establecidas
   en Estados Unidos, y la analítica se envía además a servidores de PostHog situados en Estados
   Unidos, por lo que su personal técnico puede acceder a la información desde allí. Si resides
-  en la Unión Europea o en el Reino Unido, ni Brasil ni Estados Unidos cuentan con una decisión
-  general de adecuación, y estas transferencias se apoyan en las cláusulas contractuales tipo
-  aprobadas por la Comisión Europea que esos proveedores incorporan a sus condiciones de
-  tratamiento de datos. Si quieres más detalle sobre estas garantías, escríbenos a
+  en la Unión Europea o en el Reino Unido, las garantías de transferencia dependen del
+  proveedor y del tratamiento. Si quieres conocer las garantías aplicables a tus datos,
+  escríbenos a
   <a href="mailto:soporte@andamia.io">soporte@andamia.io</a>.</p>
   <p>RevenueCat puede tratar datos de suscripción en Estados Unidos y mediante sus
   subencargados. Sus condiciones de tratamiento incluyen mecanismos para transferencias
-  internacionales, incluidas cláusulas contractuales tipo cuando resulten aplicables.
-  <strong>Pendiente antes de publicar este borrador:</strong> acreditar la contraparte de
-  Andamia, las condiciones aceptadas y la configuración efectiva; esta redacción no acredita
-  por sí sola un contrato firmado ni una garantía jurídica suficiente para cada país.</p>
+  internacionales, incluidas cláusulas contractuales tipo cuando resulten aplicables.</p>
 
   <h2>Cuánto tiempo se conservan</h2>
   <p>Depende del tipo de dato y del proveedor:</p>
@@ -167,9 +174,12 @@
     <li><strong>Compras y suscripciones:</strong> pueden conservarse después de cerrar la
     cuenta para restauración, soporte y obligaciones legales. Eliminar la cuenta de Cumbra
     no borra automáticamente estos registros en Apple ni en RevenueCat. Puedes solicitar su
-    supresión a Andamia; explicaremos las retenciones legalmente necesarias.
-    <strong>Pendiente antes de publicar:</strong> confirmar y documentar los plazos efectivos
-    y el procedimiento de atención con RevenueCat, sin prometer una cifra no verificada.</li>
+    supresión a Andamia. Al responderte, te informaremos de los datos que deban conservarse y por qué.</li>
+    <li><strong>Recordatorios:</strong> conservamos la zona horaria y tus preferencias
+    mientras mantengas la cuenta. Los registros técnicos de entrega se eliminan al terminar
+    de procesarlos. La tarea periódica descarta los registros pendientes de más de 48 horas.
+    Al confirmar el apagado, se eliminan los registros de entrega de tu cuenta y el
+    identificador guardado por Cumbra.</li>
     <li><strong>La base de datos</strong> —tu correo, tu progreso y tus respuestas—: mientras
     tengas la cuenta abierta. Al eliminarla, se pide su supresión.</li>
     <li><strong>Los respaldos de seguridad cifrados</strong> de nuestro proveedor: pueden
@@ -185,7 +195,7 @@
   <div class="tarjeta">
     <p>Desde la aplicación: <strong>Perfil → Eliminar cuenta</strong>.</p>
     <p><strong>Eliminar tu cuenta no cancela tu suscripción de Apple.</strong> Cancélala en
-    Ajustes → Apple ID → Suscripciones. La solicitud de eliminación de datos no equivale a
+    los ajustes de suscripciones de tu cuenta de Apple. La solicitud de eliminación de datos no equivale a
     una cancelación ni a un reembolso de la tienda.</p>
     <p>Es irreversible: no guardamos una copia de tu progreso para devolvértela después. Esto
     es lo que hace esa acción:</p>
@@ -214,17 +224,17 @@
   <p>Puedes pedirnos acceso a tus datos, su rectificación, su supresión, la limitación de su
   tratamiento, oponerte al tratamiento y solicitar la portabilidad, es decir, recibir una copia
   en un formato estructurado, de uso común y lectura mecánica. Si un tratamiento se basa en tu
-  consentimiento —el identificador de notificaciones—, puedes retirarlo en cualquier momento,
-  desde los ajustes de tu teléfono o escribiéndonos, sin que ello afecte a la licitud del
+  consentimiento —los recordatorios—, puedes retirarlo en cualquier momento desde
+  <strong>Perfil → Recordatorio diario</strong> o escribiéndonos, sin que ello afecte a la licitud del
   tratamiento anterior.</p>
 
-  <p>Escribe a <a href="mailto:soporte@andamia.io">soporte@andamia.io</a> y respondemos en un
-  plazo máximo de treinta días; si la solicitud es especialmente compleja podremos ampliarlo,
-  informándote del motivo.</p>
+  <p>Escribe a <a href="mailto:soporte@andamia.io">soporte@andamia.io</a>. Te responderemos
+  en el plazo que establezca la legislación aplicable a tu solicitud.</p>
 
-  <p>Estos derechos te corresponden por la Ley 19.628 sobre protección de la vida privada de
-  Chile y, desde su entrada en vigencia, por la Ley 21.719. Si resides en la Unión Europea o en
-  el Reino Unido, te ampara el Reglamento General de Protección de Datos.</p>
+  <p>El alcance de estos derechos depende de la legislación aplicable. En Chile rige la
+  Ley 19.628. La entrada en vigencia general de la Ley 21.719 está prevista para el
+  <strong>15 de octubre de 2027</strong>, según la Ley 21.855. En la Unión Europea y el
+  Reino Unido se aplican sus respectivas normas de protección de datos cuando corresponda.</p>
 
   <p>Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la autoridad que te
   corresponda: en la Unión Europea, la autoridad de control de tu país de residencia; en el
