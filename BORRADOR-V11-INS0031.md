@@ -23,6 +23,10 @@ Base publicada `ce83eeed1202e9d63c726d78bf267e6837a14057` (v10). Rama de borrado
 - Confirmar las contrapartes y garantías de los proveedores y la configuración del candidato antes de cerrar las declaraciones de tienda. Revisar el plazo de los respaldos y la retención de analítica.
 - Claude revisa y Lisseth acepta la revisión final antes de coordinar una publicación. La política vigente está en `main`.
 
+## Corrección de proveedores · INS-0054 · 01-12-2026
+
+La redacción corregida responde a las dos observaciones que Codex dejó en el expediente de INS-0054 y que Dirección confirmó el 01-12-2026. RevenueCat se identifica como encargado de los datos de usuarios finales que recibe del desarrollador. Expo actúa como encargado dentro de sus servicios y puede actuar como responsable cuando trata datos agregados o desidentificados para mejorar sus productos o servicios. [Política de privacidad de RevenueCat, «End User Information»](https://www.revenuecat.com/privacy) · [Términos de Expo, §3.2](https://expo.dev/terms#3-2-data-protection)
+
 ## Fuentes primarias
 
 - Plazo para pronunciarse sobre la solicitud del titular. [Biblioteca del Congreso Nacional de Chile, Ley 19.628, artículo 16](https://www.bcn.cl/leychile/navegar?idNorma=141599&idVersion=2026-10-21#art16)
