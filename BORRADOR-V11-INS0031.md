@@ -25,7 +25,7 @@ Base publicada `ce83eeed1202e9d63c726d78bf267e6837a14057` (v10). Rama de borrado
 
 ## Corrección de proveedores · INS-0054 · 01-12-2026
 
-La redacción corregida responde a las dos observaciones que Codex dejó en el expediente de INS-0054 y que Dirección confirmó el 01-12-2026. RevenueCat se identifica como encargado de los datos de usuarios finales que recibe del desarrollador. Expo actúa como encargado dentro de sus servicios y puede actuar como responsable cuando trata datos agregados o desidentificados para mejorar sus productos o servicios. [Política de privacidad de RevenueCat, «End User Information»](https://www.revenuecat.com/privacy) · [Términos de Expo, §3.2](https://expo.dev/terms#3-2-data-protection)
+La redacción corregida responde a las dos observaciones que Codex dejó en el expediente de INS-0054 y que Dirección confirmó el 01-12-2026. RevenueCat se identifica como encargado de los datos de usuarios finales que recibe del desarrollador. Expo actúa como encargado dentro de sus servicios y puede actuar como responsable cuando trata datos agregados o desidentificados para mejorar sus productos o servicios. [Política de privacidad de RevenueCat, «End User Information»](https://www.revenuecat.com/privacy) · [Términos de Expo, §3.2](https://expo.dev/terms#32-gdpr)
 
 ## Fuentes primarias
 
